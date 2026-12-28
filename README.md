@@ -36,6 +36,7 @@ If you're putting your first agent into production and want a small, sensible st
 
 ## Evaluation and testing
 
+- [agentest](https://github.com/srpadmanabhuni/agentest) - pytest for AI Agents: offline tests of what your agent's tool calls and traces did.
 - [DeepEval](https://github.com/confident-ai/deepeval) - Pytest-style evaluation for LLM apps, with metrics for RAG, agents and tool use.
 - [Inspect](https://github.com/UKGovernmentBEIS/inspect_ai) - Evaluation framework from the UK AI Security Institute. Strong on agentic and tool-using tasks.
 - [promptfoo](https://github.com/promptfoo/promptfoo) - Declarative test cases for prompts, models and agents, with CI integration and red-teaming built in.
