@@ -38,6 +38,7 @@ If you're putting your first agent into production and want a small, sensible st
 
 - [DeepEval](https://github.com/confident-ai/deepeval) - Pytest-style evaluation for LLM apps, with metrics for RAG, agents and tool use.
 - [Inspect](https://github.com/UKGovernmentBEIS/inspect_ai) - Evaluation framework from the UK AI Security Institute. Strong on agentic and tool-using tasks.
+- [NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi) - Compare aligned observations from repeated n8n missions using locally constructed manifests.
 - [promptfoo](https://github.com/promptfoo/promptfoo) - Declarative test cases for prompts, models and agents, with CI integration and red-teaming built in.
 - [Ragas](https://github.com/explodinggradients/ragas) - Metrics and test-set generation for retrieval-augmented generation.
 - [agentevals](https://github.com/langchain-ai/agentevals) - Evaluators for agent trajectories: did the agent take the right steps, not just reach the right answer.
